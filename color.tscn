@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bmmtd2wl4rtd5"]
+
+[ext_resource type="Script" uid="uid://d2knsxtynhjxm" path="res://color.gd" id="1_ey7p5"]
+[ext_resource type="Texture2D" uid="uid://bbduk35sdpt5k" path="res://blue.png" id="2_gn5yo"]
+[ext_resource type="Texture2D" uid="uid://cbdp5hme2nwss" path="res://green.png" id="3_t1hg3"]
+[ext_resource type="Texture2D" uid="uid://bjrqk425of7hf" path="res://red.png" id="4_ox75c"]
+[ext_resource type="Texture2D" uid="uid://clu41p2v3tnd6" path="res://yellow.png" id="5_gy5de"]
+
+[node name="color" type="Sprite2D" unique_id=98025919]
+texture = ExtResource("2_gn5yo")
+script = ExtResource("1_ey7p5")
+stage_textures = Array[Texture2D]([ExtResource("2_gn5yo"), ExtResource("3_t1hg3"), ExtResource("4_ox75c"), ExtResource("5_gy5de")])

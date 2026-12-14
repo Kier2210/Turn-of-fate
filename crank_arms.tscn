@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dp4mpwo7d6v77"]
+
+[ext_resource type="Script" uid="uid://fgx86eeldcp6" path="res://crank_arms.gd" id="1_1js18"]
+[ext_resource type="Texture2D" uid="uid://bh82fw4cfcjxx" path="res://korba0000.png" id="6_bcp7c"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_1js18"]
+radius = 16.0
+height = 146.0
+
+[node name="crank" type="Node2D" unique_id=1437627374]
+script = ExtResource("1_1js18")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1508345969]
+position = Vector2(7.9999995, 56.999996)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("6_bcp7c")
+
+[node name="HandleArea" type="Area2D" parent="." unique_id=1669831062]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HandleArea" unique_id=1948551928]
+position = Vector2(2, 75)
+shape = SubResource("CapsuleShape2D_1js18")
