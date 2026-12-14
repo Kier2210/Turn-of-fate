@@ -1,0 +1,146 @@
+[gd_scene format=3 uid="uid://cdn5fshnww6ur"]
+
+[ext_resource type="Script" uid="uid://bgx327qxwma5c" path="res://general_code.gd" id="1_0f027"]
+[ext_resource type="PackedScene" uid="uid://ct72ae733cqis" path="res://pulka.tscn" id="2_2c62f"]
+[ext_resource type="Script" uid="uid://cwoysevjqdqgq" path="res://node_2d.gd" id="2_5smuj"]
+[ext_resource type="Texture2D" uid="uid://cxll7fwwe5po2" path="res://retro-tlo-z-tekstura-starego-papieru_196038-4058.png" id="2_ghshe"]
+[ext_resource type="Texture2D" uid="uid://ctqnhv475hg2v" path="res://rhtehtr.png" id="3_fv2he"]
+[ext_resource type="PackedScene" uid="uid://dp4mpwo7d6v77" path="res://crank_arms.tscn" id="3_gyfs4"]
+[ext_resource type="PackedScene" uid="uid://cs6un3ah8b38l" path="res://go.tscn" id="4_d5x1h"]
+[ext_resource type="PackedScene" uid="uid://bmmtd2wl4rtd5" path="res://color.tscn" id="5_8mm7a"]
+[ext_resource type="PackedScene" uid="uid://t5j0cyw6pbgg" path="res://bg.tscn" id="6_hq1ik"]
+[ext_resource type="Texture2D" uid="uid://c3ld304bpk6u2" path="res://sprite0014.png" id="7_vimvf"]
+[ext_resource type="Texture2D" uid="uid://bgeu3vxwn4efq" path="res://sprite0004.png" id="7_wr18j"]
+[ext_resource type="Texture2D" uid="uid://1amacrh107vi" path="res://sprite0015.png" id="8_ghshe"]
+[ext_resource type="Texture2D" uid="uid://d3xhhuijqr5dv" path="res://sprite0002.png" id="8_qwutr"]
+[ext_resource type="Texture2D" uid="uid://c0af5ynswytg" path="res://sprite0001.png" id="9_671wp"]
+[ext_resource type="Texture2D" uid="uid://cm66itvw5xgow" path="res://sprite0016.png" id="9_fv2he"]
+[ext_resource type="Texture2D" uid="uid://6q6mqplqbpun" path="res://sprite0017.png" id="10_5smuj"]
+[ext_resource type="Texture2D" uid="uid://osu54mtej0ym" path="res://sprite0003.png" id="10_mo76n"]
+[ext_resource type="Texture2D" uid="uid://chp2u56epgvo0" path="res://sprite0009.png" id="11_7th4q"]
+[ext_resource type="Texture2D" uid="uid://viqclofn5cqm" path="res://sprite0005.png" id="11_42l1d"]
+[ext_resource type="Texture2D" uid="uid://yvt2pgxbi5wt" path="res://sprite0006.png" id="12_2jcla"]
+[ext_resource type="Texture2D" uid="uid://m2nvda1drg7m" path="res://sprite0010.png" id="12_6jybn"]
+[ext_resource type="Texture2D" uid="uid://csy1ttvkdboqp" path="res://sprite0011.png" id="13_84odl"]
+[ext_resource type="Texture2D" uid="uid://baoclqioedqv4" path="res://sprite0007.png" id="13_m35m6"]
+[ext_resource type="Texture2D" uid="uid://7hdonqftg6i2" path="res://sprite0012.png" id="14_ak604"]
+[ext_resource type="Texture2D" uid="uid://dkh1qnxctr434" path="res://sprite0008.png" id="14_u0ygc"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vimvf"]
+size = Vector2(137, 251)
+
+[node name="main_scene" type="Node2D" unique_id=292719662]
+
+[node name="OrderManager" type="Node2D" parent="." unique_id=202838119]
+script = ExtResource("1_0f027")
+
+[node name="OrderTimer" type="Timer" parent="OrderManager" unique_id=1062598638]
+
+[node name="VBoxContainer" type="VBoxContainer" parent="OrderManager" unique_id=1553281390]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureRect" type="TextureRect" parent="OrderManager/VBoxContainer" unique_id=720140142]
+layout_mode = 2
+
+[node name="TextureRect2" type="TextureRect" parent="OrderManager/VBoxContainer" unique_id=865862151]
+layout_mode = 2
+
+[node name="TextureRect3" type="TextureRect" parent="OrderManager/VBoxContainer" unique_id=1774912827]
+layout_mode = 2
+
+[node name="HUD" type="CanvasLayer" parent="OrderManager" unique_id=1581406053]
+
+[node name="TimerLabel" type="Label" parent="OrderManager/HUD" unique_id=388581412]
+
+[node name="MoneyLabel" type="Label" parent="OrderManager/HUD" unique_id=1936167870]
+visible = false
+
+[node name="InfoLabel" type="Label" parent="OrderManager/HUD" unique_id=1028360231]
+visible = false
+
+[node name="Node2D" type="Node2D" parent="." unique_id=1382441853]
+script = ExtResource("2_5smuj")
+menu = Array[String](["blue, spring, wings, cute", "red, muscular, small, cute", "yellow, chicken, horns, smug", "green, spring, claws, mad", "red, foot, small, dumb", "green, foot, wings, mad", "blue, muscular,horns, smug", "yellow, chicken, claws, dumb"])
+
+[node name="Label" type="Label" parent="Node2D" unique_id=829407971]
+offset_left = 730.0
+offset_top = 24.0
+offset_right = 770.0
+offset_bottom = 47.0
+
+[node name="RetroTloZTeksturaStaregoPapieru1960384058" type="Sprite2D" parent="." unique_id=943605270]
+position = Vector2(178.25002, 165.5)
+scale = Vector2(0.32094598, 0.41216215)
+texture = ExtResource("2_ghshe")
+
+[node name="Rhtehtr" type="Sprite2D" parent="." unique_id=1399768026]
+position = Vector2(442, 412.00006)
+scale = Vector2(0.47070315, 0.5381944)
+texture = ExtResource("3_fv2he")
+
+[node name="bg" parent="." unique_id=270433289 instance=ExtResource("6_hq1ik")]
+show_behind_parent = true
+position = Vector2(574.99994, 323.99997)
+scale = Vector2(0.61, 0.61)
+
+[node name="pulka" parent="." unique_id=196085017 instance=ExtResource("2_2c62f")]
+visible = false
+position = Vector2(653, 589)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=196766660]
+position = Vector2(576, 324)
+
+[node name="crank" parent="." unique_id=1437627374 instance=ExtResource("3_gyfs4")]
+position = Vector2(97, 471)
+
+[node name="go" parent="." unique_id=1435030535 instance=ExtResource("4_d5x1h")]
+visible = false
+position = Vector2(128, 507)
+scale = Vector2(0.5, 0.5)
+
+[node name="crank2" parent="." unique_id=1082839056 instance=ExtResource("3_gyfs4")]
+position = Vector2(301, 469)
+
+[node name="crank3" parent="." unique_id=1121951175 instance=ExtResource("3_gyfs4")]
+position = Vector2(504, 472)
+
+[node name="crank4" parent="." unique_id=1551694678 instance=ExtResource("3_gyfs4")]
+position = Vector2(711, 474)
+
+[node name="Dadudel" type="Node2D" parent="." unique_id=2067680439]
+
+[node name="Area2D" type="Area2D" parent="Dadudel" unique_id=1074958812]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Dadudel/Area2D" unique_id=1666901870]
+position = Vector2(179.5, 176.49998)
+shape = SubResource("RectangleShape2D_vimvf")
+
+[node name="legs" parent="Dadudel" unique_id=566652495 instance=ExtResource("5_8mm7a")]
+position = Vector2(186.00003, 182)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("7_vimvf")
+stage_textures = Array[Texture2D]([ExtResource("7_vimvf"), ExtResource("8_ghshe"), ExtResource("9_fv2he"), ExtResource("10_5smuj")])
+
+[node name="color" parent="Dadudel" unique_id=576907064 instance=ExtResource("5_8mm7a")]
+position = Vector2(181, 126.999985)
+scale = Vector2(0.08, 0.08)
+texture = ExtResource("7_wr18j")
+stage_textures = Array[Texture2D]([ExtResource("7_wr18j"), ExtResource("8_qwutr"), ExtResource("9_671wp"), ExtResource("10_mo76n")])
+
+[node name="arms" parent="Dadudel" unique_id=98025919 instance=ExtResource("5_8mm7a")]
+position = Vector2(175.00003, 81)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("11_7th4q")
+stage_textures = Array[Texture2D]([ExtResource("11_7th4q"), ExtResource("12_6jybn"), ExtResource("13_84odl"), ExtResource("14_ak604")])
+
+[node name="face" parent="Dadudel" unique_id=875550910 instance=ExtResource("5_8mm7a")]
+position = Vector2(180, 140.99998)
+scale = Vector2(0.07, 0.07)
+texture = ExtResource("11_42l1d")
+stage_textures = Array[Texture2D]([ExtResource("11_42l1d"), ExtResource("12_2jcla"), ExtResource("13_m35m6"), ExtResource("14_u0ygc")])
+
+[connection signal="spin_completed" from="crank" to="Dadudel/color" method="_on_crank_spin_completed"]
+[connection signal="spin_completed" from="crank2" to="Dadudel/face" method="_on_crank_2_spin_completed"]
+[connection signal="spin_completed" from="crank3" to="Dadudel/arms" method="_on_crank_3_spin_completed"]
+[connection signal="spin_completed" from="crank4" to="Dadudel/legs" method="_on_crank_4_spin_completed"]

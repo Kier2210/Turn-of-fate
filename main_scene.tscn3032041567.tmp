@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cdn5fshnww6ur"]
+
+[ext_resource type="Script" uid="uid://bgx327qxwma5c" path="res://general_code.gd" id="1_0f027"]
+[ext_resource type="PackedScene" uid="uid://ct72ae733cqis" path="res://pulka.tscn" id="2_2c62f"]
+[ext_resource type="PackedScene" uid="uid://dp4mpwo7d6v77" path="res://crank_arms.tscn" id="3_gyfs4"]
+
+[node name="main_scene" type="Node2D" unique_id=292719662]
+
+[node name="general_code" type="Node2D" parent="." unique_id=202838119]
+script = ExtResource("1_0f027")
+
+[node name="pulka" parent="." unique_id=196085017 instance=ExtResource("2_2c62f")]
+position = Vector2(653, 589)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=196766660]
+position = Vector2(577, 323)
+
+[node name="crank" parent="." unique_id=1437627374 instance=ExtResource("3_gyfs4")]
+position = Vector2(211, 336)

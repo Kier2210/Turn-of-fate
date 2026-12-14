@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://d2vwgjs7sffrx"]
+
+[ext_resource type="Texture2D" uid="uid://2vnt5gck8c83" path="res://fghbfgddfhshds.png" id="2_nqbxw"]
+[ext_resource type="Script" uid="uid://brn0vf80fchoh" path="res://button.gd" id="3_vdpvh"]
+
+[node name="ihabruyc" type="Node2D" unique_id=1949350165]
+
+[node name="Control" type="Control" parent="." unique_id=18140843]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 426.0
+offset_top = 515.0
+offset_right = 732.0
+offset_bottom = 641.0
+script = ExtResource("3_vdpvh")
+
+[node name="StartButton" type="Button" parent="Control" unique_id=1335616432]
+layout_mode = 0
+offset_left = 314.0
+offset_top = -437.0
+offset_right = 708.0
+offset_bottom = -318.0
+
+[node name="Fghbfgddfhshds" type="Sprite2D" parent="." unique_id=1514537818]
+position = Vector2(576.875, 323.24997)
+scale = Vector2(0.6053385, 0.6143518)
+texture = ExtResource("2_nqbxw")

@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://cs6un3ah8b38l"]
+
+[ext_resource type="Script" uid="uid://byuhdxrtr3dn3" path="res://go.gd" id="1_g0811"]
+[ext_resource type="Texture2D" uid="uid://bjg0xfrr1wbia" path="res://go.png" id="1_wy5dj"]
+[ext_resource type="Texture2D" uid="uid://cixfdug20px1s" path="res://go1.png" id="2_g0811"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [{
+"duration": 5.0,
+"texture": ExtResource("1_wy5dj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_g0811")
+}],
+"loop": 1,
+"name": &"go_animation",
+"speed": 1.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+
+[node name="go" type="StaticBody2D" unique_id=1435030535]
+script = ExtResource("1_g0811")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=552801849]
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+animation = &"go_animation"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=858786979]
+shape = SubResource("RectangleShape2D_g4v7s")
